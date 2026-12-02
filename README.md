@@ -26,7 +26,7 @@ Two modes, picked per symbol from the bars themselves:
 
 | Window | Net PnL | Trades | Max drawdown | Rejected |
 | --- | --- | --- | --- | --- |
-| Dev (dual-mode bot) | **+$87.935499** | 82 | 0.002850457 | 0 |
+| Dev (dual-mode bot) | **+$89.359010** | 82 | 0.002850917 | 0 |
 | Dev (live arm alone) | -$1.154074 | 22 | 0.006908360 | 0 |
 
 Dev gate (net PnL > $0) passes. Race guardrails (≥20 trades, maxDD ≤25%)
